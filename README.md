@@ -13,7 +13,7 @@
 
 ### 🔨 Programming Languages & Tools  
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,javascript,css,lua,github&perline=5" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,css,lua,react,github&perline=5" />
 </p>
 
 ---
